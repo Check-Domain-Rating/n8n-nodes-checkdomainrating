@@ -1,0 +1,60 @@
+{
+  "name": "n8n-nodes-checkdomainrating",
+  "version": "0.1.0",
+  "description": "n8n node for CheckDomainRating.com. Get the 0 to 100 rating of any domain, one at a time or 100 at a time.",
+  "license": "MIT",
+  "homepage": "https://checkdomainrating.com/en/domain-rating-api",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "checkdomainrating",
+    "domain",
+    "rating",
+    "domain rating",
+    "seo"
+  ],
+  "author": {
+    "name": "CheckDomainRating.com",
+    "email": "hello@checkdomainrating.com",
+    "url": "https://checkdomainrating.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Check-Domain-Rating/n8n-nodes-checkdomainrating.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease",
+    "test": "node --test test/*.test.js",
+    "pretest": "n8n-node build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/CheckDomainRatingApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/CheckDomainRating/CheckDomainRating.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "^0.55.5",
+    "eslint": "9.32.0",
+    "n8n-workflow": "^2.46.5",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}

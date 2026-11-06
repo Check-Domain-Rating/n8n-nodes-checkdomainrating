@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-checkdomainrating.checkDomainRating",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/Check-Domain-Rating/n8n-nodes-checkdomainrating?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/Check-Domain-Rating/n8n-nodes-checkdomainrating?tab=readme-ov-file"
+			}
+		]
+	}
+}
